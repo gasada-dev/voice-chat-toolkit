@@ -1,0 +1,1 @@
+{"required":true,"minVersion":"0.8","package":"dev.voicehelper.mixin","compatibilityLevel":"JAVA_21","client":["KeysMixin","SettingsMixin","SessionMixin","IncomingMixin","MicMixin"],"injectors":{"defaultRequire":1}}
